@@ -40,6 +40,7 @@ Tasker came 3rd in the Productivity category in the Android Developer Challenge 
 - [Assets](#assets)
 - [Blogs](#blogs)
 - [Community](#community)
+- [Mentioned In](#mentioned-in)
 
 
 
@@ -164,3 +165,8 @@ Also share text from Tasker to any other app that supports text sharing.
 	- [Tasker App Brasil](https://www.facebook.com/groups/339632912856580/) group (Brazilian Portuguese)
 - Blogs
 	- [Tasker Profile Center](https://taskerprofilecenter.blogspot.com/)
+
+## Mentioned In
+- [Starkville Tech Meetup](https://github.com/starkville-tech-meetup/starkville-tech-meetup.github.io/blob/0e9cc0fd7b86ac02aed88f314d5bdfa5ef844186/docs/presentations/quarto/automating-where-you-least-expect/presentation.qmd#L252)
+- [More Awesome](https://github.com/0ex/more-awesome/blob/162c68241bca9458475974555591abf55e1d2439/README.md?plain=1#L1119)
+- [MattASmithWork/learningCoding](https://github.com/MattASmithWork/learningCoding/blob/99c9f5dd9dcb8f0721af1950fc728c4016596149/resource_tracking/android.xml#L7)
