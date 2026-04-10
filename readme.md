@@ -98,32 +98,32 @@ Also share text from Tasker to any other app that supports text sharing.
 - [SecureTask](https://play.google.com/store/apps/details?id=com.balda.securetask) - Makes Tasker interact with [Secure Settings](https://play.google.com/store/apps/details?id=com.intangibleobject.securesettings.plugin&hl=en_CA).
 - [MailTask](https://play.google.com/store/apps/details?id=com.balda.mailtask) - Enables Tasker to interact with emails.
 - [TouchTask](https://play.google.com/store/apps/details?id=com.balda.touchtask) - Perform gestures automatically without root.
-- [ContactsTask](https://play.google.com/store/apps/details?id=com.balda.contactstask) - Read contacts from device.
-- [AirTask](https://play.google.com/store/apps/details?id=com.balda.airtask) - Allows to send messages or files from one device to another using wifi or bluetooth.
-- [DriveTask](https://play.google.com/store/apps/details?id=com.balda.drivetask) - Allows to perform operations on Google Drive™.
-- [CalendarTask](https://play.google.com/store/apps/details?id=com.balda.calendartask) - Allows to interact with calendar.
+- [ContactsTask](https://apkpure.com/contactstask/com.balda.contactstask) - Read contacts from device.
+- [AirTask](https://apkpure.com/airtask/com.balda.airtask) - Allows to send messages or files from one device to another using wifi or bluetooth.
+- [DriveTask](https://apkpure.com/drivetask/com.balda.drivetask) - Allows to perform operations on Google Drive™.
+- [CalendarTask](https://apkpure.com/calendartask/com.balda.calendartask) - Allows to interact with calendar.
 - [QuickTask](https://play.google.com/store/apps/details?id=com.balda.quicktask) - Create custom tiles and create events in Tasker to react on.
-- [UiTask](https://play.google.com/store/apps/details?id=com.balda.uitask) - Show simple dialogs and pickers using material design.
-- [CastTask](https://play.google.com/store/apps/details?id=com.balda.casttask) - Allows you to cast multimedia content using Tasker.
+- [UiTask](https://apkpure.com/uitask/com.balda.uitask) - Show simple dialogs and pickers using material design.
+- [CastTask](https://apkpure.com/casttask/com.balda.casttask) - Allows you to cast multimedia content using Tasker.
 - [ParseTask](https://play.google.com/store/apps/details?id=com.balda.parsetask) - Read data in JSON, XML and HTML.
-- [NFC for Tasker](https://play.google.com/store/apps/details?id=com.balda.nfcfortasker) - Read and write on NFC tags using Tasker.
+- [NFC for Tasker](https://apkpure.com/nfc-for-tasker/com.balda.nfcfortasker) - Read and write on NFC tags using Tasker.
 - [Notification Listener](https://play.google.com/store/apps/details?id=com.balda.notificationlistener)- Read notification of other apps.
-- [IntentTask](https://play.google.com/store/apps/details?id=com.balda.intenttask) - Allows Tasker to send Android™ intents.
+- [IntentTask](https://apkpure.com/intenttask/com.balda.intenttask) - Allows Tasker to send Android™ intents.
 - [MeteoTask](https://play.google.com/store/apps/details?id=com.balda.meteotask) - Get weather information on Tasker.
-- [ActivityTask](https://play.google.com/store/apps/details?id=com.balda.autoactivity) - Detect when you are in a vehicle, on foot, on bike, still or if the phone is tilting.
-- [ClockTask](https://play.google.com/store/apps/details?id=com.balda.clocktask) - Interact with Android™ clock app.
-- [BlueTask](https://play.google.com/store/apps/details?id=com.balda.bluetask) - Allows audio routing using bluetooth headset.
-- [GeoTask](https://play.google.com/store/apps/details?id=com.balda.geotask) - Create geographic areas to be monitored.
-- [Auto Speed Trap](https://play.google.com/store/apps/details?id=com.balda.autospeedtrap) - Automate the start and stop of [Speed Trap](https://play.google.com/store/apps/details?id=com.balda.speedtrappro&hl=en_CA).
-- [Tasker Now](https://play.google.com/store/apps/details?id=com.balda.taskernow) - Use Google Assistant as input for Tasker from your phone or smartwatch.
+- [ActivityTask](https://apkpure.com/activitytask/com.balda.autoactivity) - Detect when you are in a vehicle, on foot, on bike, still or if the phone is tilting.
+- [ClockTask](https://apkpure.com/clocktask/com.balda.clocktask) - Interact with Android™ clock app.
+- [BlueTask](https://apkpure.com/bluetask/com.balda.bluetask) - Allows audio routing using bluetooth headset.
+- [GeoTask](https://apkpure.com/geotask/com.balda.geotask) - Create geographic areas to be monitored.
+- [Auto Speed Trap](https://apkpure.com/auto-speed-trap/com.balda.autospeedtrap) - Automate the start and stop of [Speed Trap](https://apkpure.com/speed-trap/com.balda.speedtrap).
+- [Tasker Now](https://apkpure.com/tasker-now/com.balda.taskernow) - Use Google Assistant as input for Tasker from your phone or smartwatch.
 ### Others Vendors
-- [Tasker Network Event Server](https://play.google.com/store/apps/details?id=bidoismorgan.httpevent) - Enables Tasker to trigger events when receiving messages over network.
+- [Tasker Network Event Server](https://apkpure.com/tasker-network-event-server/bidoismorgan.httpevent) - Enables Tasker to trigger events when receiving messages over network.
 - [HTTP Request Shortcuts](https://play.google.com/store/apps/details?id=ch.rmy.android.http_shortcuts) - Enables Tasker to place shortcuts/widgets on homescreen to submit HTTP requests.
-- [Notifications Off](https://play.google.com/store/apps/details?id=com.aboutmycode.NotificationsOff) - Enables Tasker to manage app notifications in a centralized way.
+- [Notifications Off](https://apkpure.com/notifications-off-root/com.aboutmycode.NotificationsOff) - Enables Tasker to manage app notifications in a centralized way.
 - [ADB Shell](https://play.google.com/store/apps/details?id=com.ADBPlugin) - Enables Tasker to send a (series of) [ADB](https://developer.android.com/studio/command-line/adb) Shell command(s) to a remote device (or the device itself) that has ADB over WiFi enabled.
-- [SharpTools Tasker Plugin & Widgets for SmartThings](https://play.google.com/store/apps/details?id=com.boshdirect.stwidgets) - [SharpTools](https://sharptools.io/) is a set of Widgets and Tasker plugins for the SmartThings™ platform.
-- [Jewish Tasker Plugin](https://play.google.com/store/apps/details?id=com.chaimchaikin.jewishdatetasker) - Tasker plugin to get the Jewish/Hebrew Date and Zmanim.
-- [RepetiTouch Pro](https://play.google.com/store/apps/details?id=com.cygery.repetitouch.pro) - RepetiTouch enables easy recording and replaying of touch events.
+- [SharpTools Tasker Plugin & Widgets for SmartThings](https://apkpure.com/sharptools-tasker-plugin-widgets-for-smartthings/com.boshdirect.stwidgets) - [SharpTools](https://sharptools.io/) is a set of Widgets and Tasker plugins for the SmartThings™ platform.
+- [Jewish Tasker Plugin](https://apkpure.com/jewish-tasker-plugin/com.chaimchaikin.jewishdatetasker) - Tasker plugin to get the Jewish/Hebrew Date and Zmanim.
+- [RepetiTouch Pro](https://apkpure.com/repetitouch-pro-root/com.cygery.repetitouch.pro) - RepetiTouch enables easy recording and replaying of touch events.
 
 ### Integrations/Utilities
 - [Termux Tasker](https://github.com/termux/termux-tasker) - Run termux commands from tasker
