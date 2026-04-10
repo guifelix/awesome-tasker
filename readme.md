@@ -170,3 +170,26 @@ Also share text from Tasker to any other app that supports text sharing.
 - [Starkville Tech Meetup](https://github.com/starkville-tech-meetup/starkville-tech-meetup.github.io/blob/0e9cc0fd7b86ac02aed88f314d5bdfa5ef844186/docs/presentations/quarto/automating-where-you-least-expect/presentation.qmd#L252)
 - [More Awesome](https://github.com/0ex/more-awesome/blob/162c68241bca9458475974555591abf55e1d2439/README.md?plain=1#L1119)
 - [MattASmithWork/learningCoding](https://github.com/MattASmithWork/learningCoding/blob/99c9f5dd9dcb8f0721af1950fc728c4016596149/resource_tracking/android.xml#L7)
+- [TechPP](https://techpp.com/2026/01/06/best-android-shortcut-apps/#:~:text=However%2C%20there%20are-,tens%20of%20websites,-and%C2%A0utilities%20that)
+
+## Repo Meta Info
+
+### Stats
+
+<a href="https://www.star-history.com/?repos=guifelix%2Fawesome-tasker&type=date&legend=top-left">
+ <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=guifelix/awesome-tasker&style=landscape1&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=guifelix/awesome-tasker&style=landscape1" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=guifelix/awesome-tasker&style=landscape1" />
+ </picture>
+</a>
+
+### Star History
+
+<a href="https://www.star-history.com/?repos=guifelix%2Fawesome-tasker&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=guifelix/awesome-tasker&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=guifelix/awesome-tasker&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=guifelix/awesome-tasker&type=date&legend=top-left" />
+ </picture>
+</a>
