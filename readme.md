@@ -124,6 +124,7 @@ Also share text from Tasker to any other app that supports text sharing.
 - [SharpTools Tasker Plugin & Widgets for SmartThings](https://apkpure.com/sharptools-tasker-plugin-widgets-for-smartthings/com.boshdirect.stwidgets) - [SharpTools](https://sharptools.io/) is a set of Widgets and Tasker plugins for the SmartThings™ platform.
 - [Jewish Tasker Plugin](https://apkpure.com/jewish-tasker-plugin/com.chaimchaikin.jewishdatetasker) - Tasker plugin to get the Jewish/Hebrew Date and Zmanim.
 - [RepetiTouch Pro](https://apkpure.com/repetitouch-pro-root/com.cygery.repetitouch.pro) - RepetiTouch enables easy recording and replaying of touch events.
+- [Tasker Island Integration](https://github.com/Nes0x/TaskerIslandIntegration) - Tasker plugin to display interactive cards and controls on the Essentials Island without root.
 
 ### Integrations/Utilities
 - [Termux Tasker](https://github.com/termux/termux-tasker) - Run termux commands from tasker
